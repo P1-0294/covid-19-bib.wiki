@@ -9,3 +9,4 @@
 1. [[Covid scholar|https://covidscholar.org/]]
    1. [[COVIDScholar: An automated COVID-19 research aggregation and analysis platform|https://arxiv.org/abs/2012.03891]]
    1. [[COVID-19 Github|https://github.com/COVID-19-Text-Mining]]
+1. [[Entity resolution|http://vladowiki.fmf.uni-lj.si/doku.php?id=notes:bib:eref]]
