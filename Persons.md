@@ -1,6 +1,36 @@
 # Persons
 
 ## General
+
+Making Sense of Researcher Services
+Justin Shanks & Kenning Arlitsch
+
+Digital Author Identifier (DAI)  Netherlands
+  https://wiki.surfnet.nl/display/standards/DAI
+  https://www.narcis.nl/
+
+Google Scholar Citations profile
+
+International Standard Name Identifier (ISNI)
+  OCLC; DOI, ISAN, ISBN, ISRC, ISSN, ISTC, and ISWC.
+  8.46 million individuals
+  (of which 2.55 million are researchers) and 525,636 organizations
+  ISNI URIs are published as Linked Open Data
+  https://isni.org/
+
+The Open Researcher and Contributor ID (ORCID)
+  It generates identifiers to individuals and organizations on request, and it also provides
+  APIs for authentication and for systems to communicate with one another.
+
+A product of Thomson Reuters, ResearcherID
+
+Scopus Author ID
+
+VIAF - The Virtual International Authority File is an OCLC-led project
+  https://viaf.org/
+  https://viaf.org/viaf/search?query=local.personalNames%20all%20%22Vladimir%20Batagelj%22&sortKeys=holdingscount&recordSchema=BriefVIAF
+  http://viaf.org/viaf/data/
+
 ## Tools
 ## Services
 
