@@ -9,4 +9,6 @@
   * [[Countries|Countries]]
   * [[Persons|Persons]]
   * [[Publishers|Publishers]]
+  * [[Other|Other]]
+  
 
