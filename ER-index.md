@@ -1,5 +1,7 @@
 # ER - index
 
+  * [[General|General]]  
+
 ## Entity Types 
   * [[Persons|Persons]]
   * [[Works|Works]]
