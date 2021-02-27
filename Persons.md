@@ -20,7 +20,7 @@
   * ORCID : 0000-0002-0240-9446  http://orcid.org/0000-0002-0240-9446
   * ResearcherId : B-9105-2008 https://publons.com/researcher/1292589/vladimir-batagelj/
   * Scopus author Id : 56037441100   https://www.scopus.com/authid/detail.uri?authorId=56037441100
-  * MS author Id : 2167694815   https://academic.microsoft.com/author/2167694815
+  * MS Academic author Id : 2167694815   https://academic.microsoft.com/author/2167694815
 
 ## Standards
 ## References
