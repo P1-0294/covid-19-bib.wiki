@@ -15,6 +15,12 @@
   * NDL : 01186397  https://id.ndl.go.jp/auth/ndlna/01186397
   * IdRef : 098544837    https://www.idref.fr/098544837
   * WikiData: Q7938266  https://www.wikidata.org/wiki/Q7938266
+  * Sicris : 01467  http://sicris.izum.si/search/rsr.aspx?opt=4&lang=slv&id=4275
+  * GoogleScholar : H68hVhMAAAAJ   https://scholar.google.com/citations?hl=en&user=H68hVhMAAAAJ
+  * ORCID : 0000-0002-0240-9446  http://orcid.org/0000-0002-0240-9446
+  * ResearcherId : B-9105-2008 https://publons.com/researcher/1292589/vladimir-batagelj/
+  * Scopus author Id : 56037441100   https://www.scopus.com/authid/detail.uri?authorId=56037441100
+  * MS author Id : 2167694815   https://academic.microsoft.com/author/2167694815
 
 ## Standards
 ## References
