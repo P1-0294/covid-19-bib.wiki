@@ -8,7 +8,8 @@
   * Impactstory
   * LinkedIn
   * ResearchGate
-  * VIVO - VIVO is an open-source Semantic Web application (vivosearch.org)
+  * VIVO - VIVO is an open-source Semantic Web application (vivosearch.org) 
+    https://duraspace.org/
 
 ## Standards
 ## References
