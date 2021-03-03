@@ -5,6 +5,27 @@
 Making Sense of Researcher Services
 Justin Shanks & Kenning Arlitsch
 
+J. Shanks and K. Arlitsch
+
+"
+The need for researcher identifiers is clear, as names are not unambiguous
+enough to assert that one person is not another. The surnames Kim, Lee,
+and Park account for nearly one-half of all Koreans (Ghosh, 2013). “Nguyen”
+is a surname held by 40% of the Vietnamese population, far more common
+than “Smith” or “Jones” in European and American populations (Enserink,
+2009). Given such ambiguity, the ability to track citations for researchers is
+severely hampered without unique identifiers.
+
+Ambiguities even occur within single authority files of names and can
+include problems of pseudonyms and various roles played by an individual
+over the course of his or her life and career (Hickey & Toves, 2014). Names
+also change through marriage, divorce, or other life circumstances. A number
+of researcher identification services have been created in recent years to
+combat such ambiguity, but the quantity of services and diversity of features
+has made it difficult to know with which ones to engage."
+
+
+
 Digital Author Identifier (DAI)  Netherlands
   https://wiki.surfnet.nl/display/standards/DAI
   https://www.narcis.nl/
